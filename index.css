@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around ;
+    button{
+      background-color: inherit;
+      border: 0;
+      height: 50px;
+      font-weight: 700;
+    }
+  }
+}
+table {
+  text-align: center;
+  td:hover {
+    background-color: aliceblue;
+    button{
+        display: flex;
+        background-color: inherit;
+    }
+  }
+  td {
+    position: relative;
+  }
+  button {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: none;
+    border: 0;
+  }
+}
